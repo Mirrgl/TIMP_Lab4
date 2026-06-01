@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+}
+
+.errorText {
+  margin: 6px 0 0;
+  color: #d64545;
+}
+
+
+.errorTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #7a1f1f;
+}
+
+.errorCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid #f1b4b4;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff5f5 0%, #ffeaea 100%);
+  box-shadow: 0 6px 16px rgba(214, 69, 69, 0.08);
+}
+
+.errorIcon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: #d64545;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.fieldBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fieldLabel {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.segmentedControl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.optionButton {
+  flex: 1 1 180px;
+  padding: 14px 18px;
+  border: 1px solid #cfcfcf;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.optionButton:hover {
+  border-color: #000000;
+}
+
+.optionButton:active {
+  transform: scale(0.98);
+}
+
+.optionButtonSelected {
+  background-color: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+.hostActions {
+  display: flex;
+  gap: 12px;
+}
+
+.hostRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.removeButton {
+  width: auto;
+  min-width: 120px;
+  margin-top: 0;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  border: none;
+  background: #ffffff;
+  color: #000000;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.statusBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.statusText {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.statusButton {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.statusButton:hover {
+  opacity: 0.9;
+}
+
+.statusButton:active {
+  transform: scale(0.98);
+}
+
+.active {
+  background-color: #1f9d55;
+}
+
+.inactive {
+  background-color: #d64545;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hostsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hostsTitle {
+  margin: 0;
+}
+
+.cardInput {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid #cfcfcf;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #000000;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.cardInput:focus {
+  border-color: #000000;
+}
+
+.cardInputError {
+  border-color: #d64545;
+  background-color: #fff7f7;
+}
+
+.cardInputError:focus {
+  border-color: #d64545;
+  box-shadow: 0 0 0 4px rgba(214, 69, 69, 0.12);
+}
+
+.saveButton {
+  margin-top: 8px;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.saveButton:hover {
+  opacity: 0.9;
+}
+
+.saveButton:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 24px;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .statusBlock {
+    align-items: stretch;
+  }
+
+  .hostRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .removeButton {
+    width: 100%;
+  }
+}
